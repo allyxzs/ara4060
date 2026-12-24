@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ARA 4060 Planner banner">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1055"/><stop offset="1" stop-color="#7597de"/></linearGradient></defs>
+  <rect width="1280" height="320" rx="24" fill="url(#g)"/>
+  <text x="64" y="130" font-family="sans-serif" font-size="64" font-weight="700" fill="#ffffff">ARA 4060 · Planner</text>
+  <text x="64" y="195" font-family="sans-serif" font-size="32" fill="#e8e6ff">Surprise Party — Crystal core, local-first, EN/PT/ES</text>
+  <text x="64" y="255" font-size="44">🎉 🗓️ 🎈</text>
+</svg>
